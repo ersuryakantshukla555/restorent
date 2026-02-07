@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #ff9f43;
+  --soft: #fff1e6;
+  --bg: #fffaf5;
+  --dark: #2d2d2d;
+  --muted: #888;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: var(--white);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+/* WRAPPER */
+.payment-wrapper {
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 22px;
+}
+
+/* LEFT */
+.payment-left {
+  background: var(--white);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 16px 36px rgba(255,159,67,0.2);
+}
+
+.payment-left h2 {
+  margin-bottom: 16px;
+}
+
+/* PAYMENT OPTION */
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--soft);
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.payment-option input {
+  accent-color: var(--primary);
+}
+
+.payment-option h4 {
+  font-size: 15px;
+}
+
+.payment-option p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* RIGHT */
+.payment-right {
+  background: var(--white);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 16px 36px rgba(255,159,67,0.25);
+  height: fit-content;
+}
+
+.payment-right h3 {
+  margin-bottom: 14px;
+}
+
+/* SUMMARY */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.summary-row.total {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+/* PAY BUTTON */
+.pay-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 18px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* SECURE */
+.secure-text {
+  margin-top: 10px;
+  font-size: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .payment-wrapper {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Orders</title>
+  <link rel="stylesheet" href="orders.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../../favorites/favourites.html">❤️</a>
+    <a href="../../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">📦 My Orders</div>
+  <div class="location">FoodHub</div>
+</header>
+
+<script src="orders.js"></script>
+
+<!-- ORDERS -->
+<section class="orders-wrapper">
+
+  <div class="order-card">
+    <div class="order-top">
+      <div>
+        <h3>Spice Hub</h3>
+        <p>Order #FH1023 • 12 Sep 2025</p>
+      </div>
+      <span class="status delivered">Delivered</span>
+    </div>
+
+    <div class="order-items">
+      <p>Chicken Biryani ×1</p>
+      <p>Paneer Butter Masala ×1</p>
+    </div>
+
+    <div class="order-bottom">
+      <span>Total: ₹360</span>
+      <button>View Details</button>
+    </div>
+  </div>
+
+  <div class="order-card">
+    <div class="order-top">
+      <div>
+        <h3>Pizza Point</h3>
+        <p>Order #FH0987 • 08 Sep 2025</p>
+      </div>
+      <span class="status cancelled">Cancelled</span>
+    </div>
+
+    <div class="order-items">
+      <p>Margherita Pizza ×2</p>
+    </div>
+
+    <div class="order-bottom">
+      <span>Total: ₹500</span>
+      <button class="disabled">View Details</button>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>

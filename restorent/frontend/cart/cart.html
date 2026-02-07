@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="cart.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile/profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../favorites/favourites.html">❤️</a>
+    <a href="../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile/profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">🛒 Your Cart</div>
+  <a href="../home/homepage.html" class="back-btn">← Back</a>
+</header>
+
+<!-- EMPTY STATE -->
+<div id="emptyState" style="display: none; text-align: center; padding: 60px 20px;">
+  <p style="font-size: 24px; color: #c5a3a3; margin: 20px 0;">Your cart is empty 🛒</p>
+  <a href="../home/homepage.html" style="color: #ff4d4f; text-decoration: none; font-weight: 600;">Start ordering delicious food</a>
+</div>
+
+<!-- CART -->
+<section class="cart-container" id="cartContainer" style="display: none;">
+
+  <!-- LEFT: ITEMS -->
+  <div class="cart-items">
+    <h2>Your Order</h2>
+    <div id="cartItemsContainer">
+      <!-- Cart items will load here -->
+    </div>
+  </div>
+
+  <!-- RIGHT: BILL -->
+  <div class="bill-box">
+    <h3>Bill Details</h3>
+
+    <div class="bill-row">
+      <span>Item Total</span>
+      <span id="itemTotal">₹0</span>
+    </div>
+
+    <div class="bill-row">
+      <span>Delivery Fee</span>
+      <span id="deliveryFee">₹40</span>
+    </div>
+
+    <div class="bill-row">
+      <span>Tax (5%)</span>
+      <span id="tax">₹0</span>
+    </div>
+
+    <div class="bill-row total">
+      <span>Grand Total</span>
+      <span id="grandTotal">₹0</span>
+    </div>
+
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button id="use-location" type="button">Use current location</button>
+      <div id="loc-status" style="font-size:12px;color:var(--muted);"></div>
+    </div>
+
+    <input id="delivery-address" type="text" placeholder="Delivery Address" required>
+    <input id="phone-number" type="text" placeholder="Phone Number" required>
+
+    <button class="place-order" id="placeOrderBtn">Place Order</button>
+  </div>
+
+</section>
+
+<script src="../data.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>

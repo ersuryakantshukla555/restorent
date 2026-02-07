@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile</title>
+  <link rel="stylesheet" href="profile.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile/profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../favorites/favourites.html">❤️</a>
+    <a href="../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile/profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">👤 My Profile</div>
+  <a href="../home/homepage.html" class="back-btn">← Back</a>
+</header>
+
+<!-- PROFILE CARD -->
+<section class="profile-wrapper">
+
+  <div class="profile-card">
+
+    <!-- USER INFO -->
+    <div class="user-info">
+      <div class="avatar">👤</div>
+      <h2>Guest User</h2>
+      <p>Login to manage your account</p>
+
+      <a href="./login/login.html" class="login-btn">Login / Sign Up</a>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+
+      <a href="./my%20orders/orders.html" class="action-item">
+        <span>📦</span>
+        <div>
+          <h4>My Orders</h4>
+          <p>View your order history</p>
+        </div>
+      </a>
+
+      <a href="./contact%20support/contact.html" class="action-item">
+        <span>📞</span>
+        <div>
+          <h4>Contact Support</h4>
+          <p>Get help & support</p>
+        </div>
+      </a>
+
+      <a href="./register%20restorent%20/restaurant-register.html" class="action-item">
+        <span>🏪</span>
+        <div>
+          <h4>Register Restaurant</h4>
+          <p>Start selling on FoodHub</p>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn">Logout</button>
+
+  </div>
+
+</section>
+
+<script src="profile.js"></script>
+</body>
+</html>

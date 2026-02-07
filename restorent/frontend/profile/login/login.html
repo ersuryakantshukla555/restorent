@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Login</title>
+  <link rel="stylesheet" href="login.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../../favorites/favourites.html">❤️</a>
+    <a href="../../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile.html">👤</a>
+  </div>
+
+</header>
+
+<div class="login-wrapper">
+
+  <div class="login-card">
+    <h1>Welcome Back 👋</h1>
+    <p>Login using your phone number to continue</p>
+
+    <form id="loginForm">
+
+      <!-- PHONE -->
+      <div class="input-group">
+        <span>+91</span>
+        <input type="tel" id="phoneInput" placeholder="Enter phone number" maxlength="10" required>
+      </div>
+
+      <button type="submit">Login</button>
+
+    </form>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

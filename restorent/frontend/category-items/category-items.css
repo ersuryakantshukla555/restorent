@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #ff4d4f;
+  --bg: #f6f7f9;
+  --dark: #1c1c1c;
+  --muted: #777;
+  --border: #ecf0f1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+}
+
+/* ===== CATEGORY INFO ===== */
+.category-info {
+  padding: 20px 24px;
+}
+
+.category-info h2 {
+  font-size: 22px;
+}
+
+.category-info p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ===== ITEMS GRID ===== */
+.items-grid {
+  padding: 0 24px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+/* ===== ITEM CARD ===== */
+.item-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+  transition: transform 0.25s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+}
+
+/* IMAGE */
+.item-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.item-content {
+  padding: 14px;
+}
+
+.item-content h3 {
+  font-size: 16px;
+}
+
+.restaurant {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* RATING */
+.rating {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.rating span {
+  color: var(--muted);
+}
+
+/* BOTTOM */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ACTIONS */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* FAVOURITE */
+.fav {
+  border: none;
+  background: #ffecec;
+  color: #ff4d4f;
+  padding: 6px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.fav:hover {
+  background: #ff4d4f;
+  color: #333;
+  transform: scale(1.1);
+}
+
+.fav.active {
+  background: #ff4d4f;
+  color: #333;
+}
+
+/* ADD TO CART */
+.cart {
+  border: none;
+  background: var(--primary);
+  color: #333;
+  padding: 6px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cart:hover {
+  background: #d56464;
+  transform: scale(1.05);
+}
+
+.cart:active {
+  transform: scale(0.98);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* LOGO */
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* LOCATION BUTTON */
+.location-btn {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--dark);
+  cursor: pointer;
+  margin-left: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.location-btn:hover {
+  background: var(--primary);
+  color: #333;
+  border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.location-btn:active {
+  transform: scale(0.95);
+}
+
+/* CENTER LINKS (DESKTOP) */
+.nav-center {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-center a.active,
+.nav-center a:hover {
+  color: #ff4d4f;
+}
+
+/* RIGHT ICONS */
+.nav-right {
+  display: none;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-right a {
+  font-size: 18px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* CART BADGE */
+.cart {
+  position: relative;
+  display: inline-block;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #ff4d4f;
+  color: #333;
+  font-size: 11px;
+  padding: 3px 7px;
+  border-radius: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .nav-center {
+    display: none;
+  }
+
+  .nav-right {
+    display: flex;
+  }
+
+  .location-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+    margin-left: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-btn {
+    padding: 3px 6px;
+    font-size: 10px;
+    margin-left: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-btn {
+    padding: 3px 6px;
+    font-size: 10px;
+    margin-left: 4px;
+  }
+}

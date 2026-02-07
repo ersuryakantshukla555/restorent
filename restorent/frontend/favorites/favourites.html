@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Favourites</title>
+  <link rel="stylesheet" href="favourites.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile/profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../favorites/favourites.html">❤️</a>
+    <a href="../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile/profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">❤️ My Favourites</div>
+  <a href="../home/homepage.html" class="back-btn">← Back</a>
+</header>
+
+<!-- EMPTY STATE -->
+<div id="emptyState" style="display: none; text-align: center; padding: 60px 20px;">
+  <p style="font-size: 24px; color: #777; margin: 20px 0;">No favourites yet ❤️</p>
+  <a href="../home/homepage.html" style="color: #ff4d4f; text-decoration: none; font-weight: 600;">Start adding your favorite items</a>
+</div>
+
+<!-- FAVOURITES CONTAINER -->
+<section class="fav-wrapper" id="favoritesContainer">
+  <!-- Dynamic favorites will load here -->
+</section>
+
+<script src="../data.js"></script>
+<script src="favorites.js"></script>
+</body>
+</html>

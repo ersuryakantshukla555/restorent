@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing Food App</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 20px;">
+    <h1>🍴 Food App - Testing Guide</h1>
+    
+    <h2>✅ What's Working:</h2>
+    <ul>
+        <li><strong>Add to Cart:</strong> Click any item's "Add" button to add to cart</li>
+        <li><strong>Cart Badge:</strong> Updates dynamically showing total items</li>
+        <li><strong>Add to Favorites:</strong> Click the heart button (❤️) on any item</li>
+        <li><strong>Cart Management:</strong> Increase/decrease quantities, remove items</li>
+        <li><strong>Favorites List:</strong> View all favorite items on favorites page</li>
+        <li><strong>Cart Display:</strong> See all cart items with running total</li>
+        <li><strong>Dynamic Categories:</strong> Click any category to see items</li>
+        <li><strong>Bill Calculation:</strong> Auto-calculates with tax and delivery fee</li>
+        <li><strong>Order Placement:</strong> Complete order with delivery details</li>
+        <li><strong>Location Detection:</strong> GPS-based location detection</li>
+    </ul>
+
+    <h2>🧪 How to Test:</h2>
+    
+    <h3>1. Add Items to Cart:</h3>
+    <ol>
+        <li>Open <a href="../home/homepage.html">homepage.html</a></li>
+        <li>Click on a category (e.g., "Burgers")</li>
+        <li>Click "Add" button on any item</li>
+        <li>Notice the cart badge updates</li>
+        <li>Go to <a href="../cart/cart.html">Cart</a> to see items</li>
+    </ol>
+
+    <h3>2. Favorite Items:</h3>
+    <ol>
+        <li>On category page, click the heart button (❤️) on any item</li>
+        <li>Go to <a href="../favorites/favourites.html">Favorites</a></li>
+        <li>See your favorite items listed</li>
+        <li>Add to cart from favorites page</li>
+        <li>Remove from favorites</li>
+    </ol>
+
+    <h3>3. Cart Functionality:</h3>
+    <ol>
+        <li>View cart items</li>
+        <li>Adjust quantities with +/- buttons</li>
+        <li>Remove items with trash icon</li>
+        <li>See auto-updated bill with tax and delivery</li>
+    </ol>
+
+    <h3>4. Place Order:</h3>
+    <ol>
+        <li>Fill in delivery address (or use GPS detection)</li>
+        <li>Enter phone number</li>
+        <li>Click "Place Order"</li>
+        <li>Order ID will be generated</li>
+        <li>Cart clears automatically</li>
+    </ol>
+
+    <h2>🗂️ File Structure:</h2>
+    <pre>
+frontend/
+├── data.js (All items by category)
+├── home/
+│   ├── homepage.html
+│   ├── script.js
+│   └── style.css
+├── category-items/
+│   ├── category-items.html (Dynamic)
+│   ├── category-items.js (Renders items)
+│   └── category-items.css
+├── cart/
+│   ├── cart.html
+│   ├── cart.js
+│   └── cart.css
+├── favorites/
+│   ├── favourites.html
+│   ├── favorites.js
+│   └── favourites.css
+└── profile/ (Not shown in test structure)
+    </pre>
+
+    <h2>💾 Data Storage (localStorage):</h2>
+    <ul>
+        <li><strong>cart:</strong> Stores cart items with quantity</li>
+        <li><strong>favorites:</strong> Stores favorite food items</li>
+        <li><strong>favoritedCategories:</strong> Stores favorited categories</li>
+        <li><strong>orders:</strong> Stores completed orders</li>
+    </ul>
+
+    <h2>🔧 Key Features:</h2>
+    <ul>
+        <li>Dynamic item rendering based on category</li>
+        <li>Real-time cart badge updates</li>
+        <li>Favorites management</li>
+        <li>Quantity adjustment</li>
+        <li>Automatic bill calculation</li>
+        <li>GPS location detection</li>
+        <li>Order management</li>
+        <li>Responsive design</li>
+    </ul>
+
+    <p>Start <a href="../home/homepage.html">here</a>!</p>
+</body>
+</html>

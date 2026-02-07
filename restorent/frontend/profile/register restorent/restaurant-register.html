@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register Your Restaurant</title>
+  <link rel="stylesheet" href="restaurant-register.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../../favorites/favourites.html">❤️</a>
+    <a href="../../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">🏪 FoodHub Partner</div>
+  <div class="location">Restaurant Registration</div>
+</header>
+
+<script src="restaurant-register.js"></script>
+
+<!-- FORM WRAPPER -->
+<section class="register-wrapper">
+
+  <div class="register-card">
+    <h1>Register Your Restaurant</h1>
+    <p>Join FoodHub and start receiving online orders</p>
+
+    <form>
+
+      <!-- RESTAURANT INFO -->
+      <h3>Restaurant Details</h3>
+
+      <input type="text" placeholder="Restaurant Name" required>
+      <input type="text" placeholder="Restaurant Address" required>
+
+      <div class="row">
+        <input type="text" placeholder="City">
+        <input type="text" placeholder="Pincode">
+      </div>
+
+      <select>
+        <option>Select Cuisine Type</option>
+        <option>Indian</option>
+        <option>Chinese</option>
+        <option>Italian</option>
+        <option>Fast Food</option>
+        <option>Bakery</option>
+      </select>
+
+      <!-- OWNER INFO -->
+      <h3>Owner Details</h3>
+
+      <input type="text" placeholder="Owner Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="email" placeholder="Email Address">
+
+      <!-- DELIVERY -->
+      <h3>Delivery Information</h3>
+
+      <div class="row">
+        <input type="number" placeholder="Delivery Radius (km)">
+        <input type="number" placeholder="Average Preparation Time (min)">
+      </div>
+
+      <button type="submit">Submit for Approval</button>
+
+      <p class="note">
+        After submission, our team will review your restaurant within 24 hours.
+      </p>
+
+    </form>
+  </div>
+
+</section>
+
+</body>
+</html>

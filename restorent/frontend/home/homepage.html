@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food App</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Maps Geocoding API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <span class="logo">🍴 FoodHub</span>
+    <button id="location-btn" class="location-btn">📍 Set Location</button>
+  </div>
+
+  <!-- CENTER -->
+  <nav class="nav-center">
+    <a href="../favorites/favourites.html">❤️ My Favorite</a>
+    <a href="../cart/cart.html" class="cart">🛒 Cart <span class="badge">0</span></a>
+    <a href="../profile/profile.html">👤 My Profile</a>
+  </nav>
+
+  <!-- RIGHT (MOBILE ICONS) -->
+  <div class="nav-right">
+    <a href="../favorites/favourites.html">❤️</a>
+    <a href="../cart/cart.html" class="cart">
+      🛒 <span class="badge">0</span>
+    </a>
+    <a href="../profile/profile.html">👤</a>
+  </div>
+
+</header>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <h1>What are you craving today?</h1>
+  <p>Fresh food, fast delivery, best restaurants near you</p>
+</section>
+
+<!-- SEARCH + SORT -->
+<section class="controls">
+  <input type="text" id="searchInput" placeholder="Search food or category...">
+
+  <select id="sortSelect">
+    <option value="default">Sort by</option>
+    <option value="az">A – Z</option>
+    <option value="special">Today’s Special</option>
+  </select>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categoryList">
+
+  <div class="category-card" data-name="Burgers">
+    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+    <span>Burgers</span>
+  </div>
+
+  <div class="category-card" data-name="Pizza">
+    <img src="https://images.unsplash.com/photo-1548365328-8b849e6c7b74">
+    <span>Pizza</span>
+  </div>
+
+  <div class="category-card" data-name="Indian">
+    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+    <span>Indian</span>
+  </div>
+
+  <div class="category-card" data-name="Chinese">
+    <img src="https://images.unsplash.com/photo-1604908177522-4027f34ad7b0">
+    <span>Chinese</span>
+  </div>
+
+  <div class="category-card" data-name="South Indian">
+    <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a">
+    <span>South Indian</span>
+  </div>
+
+  <div class="category-card" data-name="Fast Food">
+    <img src="https://images.unsplash.com/photo-1606755962773-d324e9a13086">
+    <span>Fast Food</span>
+  </div>
+
+  <div class="category-card" data-name="Bakery">
+    <img src="https://images.unsplash.com/photo-1608198093002-de2f2f5b5c3a">
+    <span>Bakery</span>
+  </div>
+
+  <div class="category-card" data-name="Desserts">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+    <span>Desserts</span>
+  </div>
+
+  <div class="category-card" data-name="Drinks">
+    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+    <span>Drinks</span>
+  </div>
+  <div class="category-card special" data-name="Today's Special">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    <span>Today's Special</span>
+  </div>
+
+</section>
+
+<script src="../data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
